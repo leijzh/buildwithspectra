@@ -1,0 +1,62 @@
+﻿:root{
+  --paper:#f4efe7;
+  --ink:#111827;
+  --muted:#6d7280;
+  --line:#ded4c6;
+  --blue:#3157ff;
+}
+*{box-sizing:border-box}
+html,body{min-height:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Arial,sans-serif}
+a{color:inherit}
+.page{min-height:100vh;display:grid;grid-template-columns:.92fr 1.08fr;align-items:center;padding:clamp(32px,6vw,84px);position:relative;gap:clamp(42px,7vw,96px)}
+.language{position:absolute;right:clamp(24px,5vw,72px);top:clamp(22px,4vw,54px)}
+.language button{border:1px solid var(--line);background:#fffdf8;border-radius:999px;padding:8px 14px;font-weight:800;letter-spacing:.04em;color:var(--ink);cursor:pointer}
+.brand-block{display:flex;align-items:center;justify-content:center;min-height:420px;border-right:1px solid var(--line);padding-right:clamp(28px,5vw,72px)}
+.brand-block img{width:min(360px,34vw);height:auto;display:block}
+.content{max-width:780px;font-size:clamp(20px,2vw,28px);line-height:1.48;letter-spacing:-.02em}
+.content p{margin:0 0 1.15em}
+.content .label{font-size:clamp(16px,1.35vw,19px);letter-spacing:0;color:var(--ink);margin-top:2.2em;margin-bottom:.55em}
+.email{font-size:clamp(28px,3.4vw,48px);line-height:1.05;font-weight:760;letter-spacing:-.035em;text-decoration:none;border-bottom:2px solid currentColor;color:var(--ink)}
+.email:hover{color:var(--blue)}
+.muted{font-size:clamp(14px,1.15vw,16px);line-height:1.6;color:var(--muted);letter-spacing:.02em;margin-top:2.4em!important}
+@media(max-width:850px){.page{grid-template-columns:1fr;align-items:start;padding-top:96px}.brand-block{border-right:0;border-bottom:1px solid var(--line);min-height:auto;justify-content:flex-start;padding:0 0 44px}.brand-block img{width:220px}.content{font-size:21px}.email{font-size:30px}.language{top:22px;right:20px}}
+
+/* DST-like refinement: quieter email scale */
+.content{font-size:clamp(19px,1.85vw,26px);max-width:740px}
+.email{font-size:clamp(24px,2.55vw,38px);font-weight:720;border-bottom:1.5px solid currentColor}
+.brand-block img{width:min(330px,31vw)}
+@media(max-width:850px){.brand-block img{width:210px}.email{font-size:26px}}
+
+/* Email as a compact clickable card */
+.email{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  font-size:clamp(18px,1.55vw,24px)!important;
+  line-height:1.2!important;
+  font-weight:680!important;
+  letter-spacing:-.015em!important;
+  text-decoration:none!important;
+  border:1px solid var(--line)!important;
+  border-bottom:1px solid var(--line)!important;
+  border-radius:14px!important;
+  background:#fffdf8!important;
+  padding:14px 18px!important;
+  color:var(--ink)!important;
+  box-shadow:0 10px 24px rgba(40,32,22,.055)!important;
+}
+.email:hover{
+  color:var(--blue)!important;
+  border-color:var(--blue)!important;
+}
+.content .label{
+  margin-bottom:.8em!important;
+}
+@media(max-width:850px){.email{font-size:20px!important;padding:12px 14px!important;border-radius:12px!important}}
+
+/* White background version */
+:root{--paper:#ffffff;--card:#ffffff;--line:#e5e5e5;}
+body{background:#ffffff!important;}
+.email{background:#ffffff!important;}
+.language button{background:#ffffff!important;}
